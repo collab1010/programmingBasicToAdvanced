@@ -1,306 +1,15 @@
-// 250+ C Programs for Practice
-/*
-
-
-
-
-250+ C Programs for Practice PDF Free 
-Download
-1. Simple C Questions
-• Area and Circumference of a Circle                            [Done]
-• Print Ascii Value of the Character                            [Done]
-• Area of Triangle                                              [Done]
-• Convert a Person’s Name in Abbreviated 
-• Simple Interest                                               [Done]
-• Gross Salary of an Employee
-• Percentage of 5 Subjects
-• Converting Temperature Celsius into Fahrenheit
-• The Display Size of the Different Data Type
-• Factorial of a Given Number
-• Read Integer (N) and Print the First Three Powers (N^1, N^2, N^3)
-• Area of a Circle
-• LCM of Two Numbers
-• GCD of Two Numbers
-2. If/Else Statement
-• The Greatest Number Among the Given Three Number
-• The Number Is Positive or Negative
-• Character Is Vowel or Consonant
-• A Character Is an Alphabet or Not
-• Uppercase, Lowercase, Special Character, or Digit
-• The Number Is Positive or Negative
-• The Number Is Even or Odd
-• Greatest of Two Numbers
-• Greatest Among Three Numbers
-• Leap Year
-• The Date Is Correct or Not
-• Voting Eligibility Checker
-• Find the maximum between two numbers.
-• Find the maximum between the three numbers.
-• Check whether a number is negative, positive or zero.
-• Check whether a number is divisible by 5 and 11 or not.
-• Find whether a number is even or odd.
-• Check whether a year is a leap year or not.
-• Check whether a character is an alphabet or not.
-• Input any alphabet and check whether it is vowel or consonant.
-• Input any character and check whether it is the alphabet, digit or special character.
-• Check whether a character is an uppercase or lowercase alphabet.
-• Input week number and print weekday.
-• Input month number and print number of days in that month.
-• Count the total number of notes in a given amount.
-• Input angles of a triangle and check whether the triangle is valid or not.
-• Input all sides of a triangle and check whether the triangle is valid or not.
-• Check whether the triangle is an equilateral, isosceles or scalene triangle.
-• Find all roots of a quadratic equation.
-• Calculate profit or loss.
-3. Loops
-1. While Loop or While-Do Loop Questions
-• Reverse A given Number
-• Find Number Is Armstrong Or Not
-• Calculate Sum of Natural Numbers
-• Display Fibonacci Series
-• Find LCM of two Numbers
-• Reverse a Number
-• Check Whether a Number is A Palindrome or Not
-• Count Number of Digits of an Integer
-• Find A Generic Root Of Number
-• Print A Calendar Taking Input From User Using Loop
-• Number Is Divisible By 11 Using (VEDIC MATH)
-• Denomination of an Amount
-2. Do-While Loop Questions
-Solve the above program using Do-While Loop
-3. For Loop Questions
-• Generate IP (Internet Protocol) Addresses Using
-• Print Multiplication Table Using
-• Sort A Float Array In Ascending And Descending Order Using
-• Find GCD of two Numbers Using
-4. Switch Case
-• Temperature Conversion Celsius To Fahrenheit And Vice Versa
-• Find The Day
-• Calculator
-• Find A Grade Of Given Marks or (Find a Grade of Given Marks Using Switch 
-Case)
-• Find Radius, Circumference and Volume of Cylinder
-• Remove All Vowels From A String
-• Print day of week name using switch case.
-• Print total number of days in a month using switch case.
-• Check whether an alphabet is a vowel or consonant using a switch case.
-• Find the maximum between two numbers using the switch case.
-• Check whether a number is even or odd using a switch case.
-• Check whether a number is positive, negative or zero using a switch case.
-• Find roots of a quadratic equation using switch case.
-• Create a Simple Calculator using a switch case.
-5. Array Questions
-• Insert An Element Desired or Specific Position In An Array
-• Remove Duplicates Items In An Array
-• Delete Element From Array At Desired Or Specific Position
-• Print “I AM IDIOT” Instead Of Your Name Using Array
-• Check String Is Palindrome Or Not Using For Loop
-• Convert All Input String Simultaneously Into Asterisk ( * )
-• Read and print elements of the array. – using recursion.
-• Print all negative elements in an array.
-• Sum of all array elements. – using recursion.
-• Find a maximum and minimum element in an array. – using recursion.
-• Get the second largest element in an array.
-• Count the total number of even and odd elements in an array.
-• Count the total number of negative elements in an array.
-• Copy all elements from an array to another array.
-• Insert an element in an array.
-• Delete an element from an array at the specified position.
-• Count frequency of each element in an array.
-• Print all unique elements in the array.
-• Count the total number of duplicate elements in an array.
-• Delete all duplicate elements from an array.
-• Merge two arrays to the third array.
-• Find the reverse of an array.
-• Put even and odd elements of an array in two separate arrays.
-• Search an element in an array.
-• Sort array elements in ascending or descending order.
-• Sort even and odd elements of the array separately.
-• Left rotate an array.
-• Right rotate an array.
-6. Matrix Questions
-• Add two matrices.
-• Subtract two matrices.
-• Perform scalar matrix multiplication.
-• Multiply two matrices.
-• Check whether two matrices are equal or not.
-• Sum of the main diagonal elements of a matrix.
-• Find the sum of minor diagonal elements of a matrix.
-• Find the sum of each row and column of a matrix.
-• Interchange diagonals of a matrix.
-• The upper triangular matrix.
-• Find a lower triangular matrix.
-• Sum of the upper triangular matrix.
-• Find the sum of a lower triangular matrix.
-• The transpose of a matrix.
-• Find determinant of a matrix.
-• Identity matrix in C.
-• Check the sparse matrix.
-• Check the symmetric matrix.
-• Recommended posts
-7. String Questions List
-• String Char-Case Change
-• A String is Palindrome or Not
-• A String Is an Anagram or Not
-• Find the length of a string.
-• Copy one string to another string.
-• Concatenate two strings.
-• Compare two strings.
-• Convert lowercase string to uppercase.
-• Convert uppercase string to lowercase.
-• Toggle case of each character of a string.
-• Find a total number of alphabets, digits or special character in a string.
-• Count the total number of vowels and consonants in a string.
-• Count the total number of words in a string.
-• Find the reverse of a string.
-• Check whether a string is a palindrome or not.
-• Reverse order of words in a given string.
-8. String Questions: Level Up
-• Find the first occurrence of a character in a given string.
-• Find the last occurrence of a character in a given string.
-• Search all occurrences of a character in a given string.
-• Count occurrences of a character in a given string.
-• Find the highest frequency character in a string.
-• Find the lowest frequency character in a string.
-• Count the frequency of each character in a string.
-• Remove the first occurrence of a character from a string.
-• Remove the last occurrence of a character from a string.
-• Delete all occurrences of a character from a string.
-• Remove all repeated characters from a given string.
-• Replace the first occurrence of a character with another in a string.
-• Replace the last occurrence of a character with another in a string.
-• Put all occurrences of a character with another in a string.
-• Find the first occurrence of a word in a given string.
-• Find the last occurrence of a word in a given string.
-• Search all occurrences of a word in a given string.
-• Count occurrences of a word in a given string.
-• Remove the first occurrence of a word from the string.
-• Remove the last occurrence of a word in a given string.
-• Delete all occurrence of a word in a given string.
-• A Trim leading white space characters from a given string.
-• Trim trailing white space characters from a given string.
-• Trim both leading and trailing white space characters from a given string.
-• Remove all extra blank spaces from the given string.
-9. Function Questions
-• Cube of any number using the function.
-• Find diameter, circumference and area of a circle using functions.
-• Maximum and minimum between two numbers using functions.
-• Check whether a number is even or odd using functions.
-• Check whether a number is prime, Armstrong or perfect number using functions.
-• Find all prime numbers between the given interval using functions.
-• Print all strong numbers between the given interval using functions.
-• Armstrong numbers between the given interval using functions.
-• Print all perfect numbers between the given interval using functions.
-• Find the power of any number using recursion.
-• Print all natural numbers between 1 to n using recursion.
-• Print all even or odd numbers in a given range using recursion.
-• Sum of all natural numbers between 1 to n using recursion.
-• Find the sum of all even or odd numbers in a given range using recursion.
-• Find reverse of any number using recursion.
-• Check whether a number is a palindrome or not using recursion.
-• Find the sum of digits of a given number using recursion.
-• Find factorial of any number using recursion.
-• Generate nth Fibonacci term using recursion.
-• Find gcd (HCF) of two numbers using recursion.
-• Find lcm of two numbers using recursion.
-• Display all array elements using recursion.
-• Find the sum of elements of the array using recursion.
-• Find maximum and minimum elements in an array using recursion.
-• Stricmp() Function (Case In-Sensitive Compare)
-• Strncat() Function (String Concatenate)
-• Strstr() Function (Sub-String)
-• Strlwr() Function (To Lower-Case)
-• Strupr() Function (To Upper-Case)
-• Strncmp() Compare & Chars
-• Strncpy() Copy N Chars
-• Strrev() String Reverse
-• Strlen() String Length
-• Strcat() String Concatenate
-• Strcmp() String Compare
-• Strcpy() Copy the String
-10. Pointer Questions
-• Add two numbers using pointers.
-• Swap two numbers using pointers.
-• Input and print array elements using a pointer.
-• Copy one array to another using pointer.
-• Swap two arrays using pointers.
-• Reverse an array using pointers.
-• Search an element in an array using pointers.
-• Access two-dimensional array using pointers.
-• Add two matrix using pointers.
-• Multiply two matrix using pointers.
-• Find the length of the string using pointers.
-• In short How to Copy one string to another using pointer.
-• Concatenate two strings using pointers.
-• Compare two strings using pointers.
-• Find the reverse of a string using pointers.
-• Sort array using pointers.
-• Return multiple values from a function using pointers.
-11. File Handling
-• Create a file and write contents, save and close the file.
-• Read file contents and display them on the console.
-• Read numbers from a file and write even, odd and prime numbers to separate file.
-• Append content to a file.
-• Compare two files.
-• How to Copy contents from one file to another file.
-• Merge two files to the third file.
-• Count characters, words and lines in a text file.
-• Delete a word from a text file.
-• Remove the specific line from a text file.
-• Remove empty lines from a text file.
-• Find the occurrence of a word in a text file.
-• Count occurrences of a word in a text file.
-• Count occurrences of all words in a text file.
-• Find and replace a word in a text file.
-• Replace a specific line in a text file.
-• Print source code of the same program.
-• Convert uppercase to the lowercase character and vice versa in a text file.
-• Find properties of a file using stat() function.
-• Check if a file or directory exists.
-• Rename a file using rename() function.
-• List all files and sub-directories recursively.
-12. Sorting
-• Bubble Sort in C
-• Bucket or Radix Sort in C
-• Shell Sort in C
-• Merge Sort in C
-• Heap Sort in C
-• Selection Sort in C
-• Insertion Sort in C
-13. Searching
-• Binary Search in C
-• Linear Search in C
-• Recursive Binary Search in C
-14. Tricky Questions for Expert Only | Legendary 
-level
-This is a high-level section for legendary programmers or thinkers, this section can help you 
-to become a pro programmer. In this section, two categories are the number pattern and start 
-pattern. I just keep the pattern programming and number programming separate. All the 
-tricky questions or we can say that number programming or start pattern programming 
-solutions of c programming questions and answers are below.
-• Number Series- C Programming Questions and Answers
-• Start Pattern Printing- C Programming Questions and Answers
-• Puzzles Questions
-15. Puzzles Questions
-• Print numbers from 1 to n without using a semicolon?
-• Sum of two numbers without using any operator
-• How to show memory representation of c variables?
-• Condition to print “HelloWorld”
-• Modify/add only one character and print ‘*’ exactly 20 times
-• Sum the digits of a given number in a single statement?
-For Solutions Please Visit.
-https://cstutorialpoint.com/c-programming-examples/
-Thanks
-
-
-
-
-*/
 
 
 #include <stdio.h>
 #include <math.h>
+#include <string.h>
+#include <ctype.h>
 
+
+
+
+#define PI 3.14159265f
+/*
 // 250+ C Programs for Practice
 int basicArithmeticOperations()
 {
@@ -661,9 +370,431 @@ int factorialOfGivenNumber() // what is the logic behind this?
     return 0;
 }
 
+
+
+int Persons_Name_in_Abbreviated() {
+    char name[100];
+    int i, last_space = -1;
+
+    printf("Enter full name: ");
+    fgets(name, sizeof(name), stdin);
+
+    // Remove trailing newline character added by fgets
+    name[strcspn(name, "\n")] = '\0';
+
+    int len = strlen(name);
+
+    // Find the index of the last space (separating the surname)
+    for (i = 0; i < len; i++) {
+        if (name[i] == ' ') {
+            last_space = i;
+        }
+    }
+
+    printf("Abbreviated name: ");
+
+    // If there are no spaces, print the single name as is
+    if (last_space == -1) {
+        printf("%s\n", name);
+        return 0;
+    }
+
+    // Print the first initial
+    if (name[0] != ' ') {
+        printf("%c. ", toupper(name[0]));
+    }
+
+    // Print initials for any middle names before the last space
+    for (i = 1; i < last_space; i++) {
+        if (name[i] == ' ' && name[i + 1] != ' ') {
+            printf("%c. ", toupper(name[i + 1]));
+        }
+    }
+
+    // Print the full surname after the last space
+    for (i = last_space + 1; i < len; i++) {
+        printf("%c", name[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+    for (i = last_space + 1; i < len; i++) {
+        printf("%c", name[i]);
+    }
+    printf("\n");
+
+    return 0;
+}
+
+
+
+int GrossSalary() {
+    float basic, hra, da, gross;
+
+    printf("Enter basic salary: ");
+    scanf("%f", &basic);
+
+    // Example rates: HRA = 20% of basic, DA = 50% of basic
+    hra = basic * 0.20f;
+    da = basic * 0.50f;
+    gross = basic + hra + da;
+
+    printf("Basic Salary: %.2f\n", basic);
+    printf("HRA (20%%):    %.2f\n", hra);
+    printf("DA (50%%):     %.2f\n", da);
+    printf("Gross Salary: %.2f\n", gross);
+
+    return 0;
+}
+
+int Percentage5Subjects() {
+    float s1, s2, s3, s4, s5, total, percentage;
+
+    printf("Enter marks for 5 subjects (out of 100 each): ");
+    scanf("%f %f %f %f %f", &s1, &s2, &s3, &s4, &s5);
+
+    total = s1 + s2 + s3 + s4 + s5;
+    percentage = (total / 500.0f) * 100.0f;
+
+    printf("Total Marks: %.2f / 500.00\n", total);
+    printf("Percentage:  %.2f%%\n", percentage);
+
+    return 0;
+}
+
+int CelsiusToFahrenheit() {
+    float celsius, fahrenheit;
+
+    printf("Enter temperature in Celsius: ");
+    scanf("%f", &celsius);
+
+    fahrenheit = (celsius * 9.0f / 5.0f) + 32.0f;
+
+    printf("Temperature in Fahrenheit: %.2f°F\n", fahrenheit);
+
+    return 0;
+}
+
+
+
+int SizeOfDataType() {
+    printf("Size of char:         %zu bytes\n", sizeof(char));
+    printf("Size of short:        %zu bytes\n", sizeof(short));
+    printf("Size of int:          %zu bytes\n", sizeof(int));
+    printf("Size of long:         %zu bytes\n", sizeof(long));
+    printf("Size of long long:    %zu bytes\n", sizeof(long long));
+    printf("Size of float:        %zu bytes\n", sizeof(float));
+    printf("Size of double:       %zu bytes\n", sizeof(double));
+    printf("Size of long double:  %zu bytes\n", sizeof(long double));
+
+    return 0;
+}
+
+int FactorialOfANumber() {
+    int n;
+    unsigned long long fact = 1;
+
+    printf("Enter a non-negative integer: ");
+    scanf("%d", &n);
+
+    if (n < 0) {
+        printf("Factorial is not defined for negative numbers.\n");
+        return 1;
+    }
+
+    for (int i = 1; i <= n; i++) {
+        fact *= i;
+    }
+
+    printf("Factorial of %d = %llu\n", n, fact);
+
+    return 0;
+}
+
+
+int ReadAndPrintTheFirstThreePowers() {
+    int n;
+
+    printf("Enter an integer: ");
+    scanf("%d", &n);
+
+    printf("N^1 = %d\n", n);
+    printf("N^2 = %d\n", n * n);
+    printf("N^3 = %d\n", n * n * n);
+
+    return 0;
+}
+
+
+
+
+int AreaOfCircle() {
+    float radius, area;
+
+    printf("Enter radius of the circle: ");
+    scanf("%f", &radius);
+
+    if (radius < 0) {
+        printf("Radius cannot be negative.\n");
+        return 1;
+    }
+
+    area = PI * radius * radius;
+
+    printf("Area of circle: %.2f\n", area);
+
+    return 0;
+}
+
+
+---------------------------
+int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}
+
+int LCMTwoNumbers() {
+    int a, b;
+
+    printf("Enter two positive integers: ");
+    scanf("%d %d", &a, &b);
+
+    if (a <= 0 || b <= 0) {
+        printf("Please enter positive integers greater than 0.\n");
+        return 1;
+    }
+
+    int lcm = (a / gcd(a, b)) * b;
+
+    printf("LCM of %d and %d = %d\n", a, b, lcm);
+
+    return 0;
+}
+
+
+
+int GCDofTwoNumbers() {
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    // Make values non-negative so GCD works for negative inputs too
+    if (a < 0) a = -a;
+    if (b < 0) b = -b;
+
+    if (a == 0 && b == 0) {
+        printf("GCD is undefined when both numbers are 0.\n");
+        return 1;
+    }
+
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+
+    printf("GCD = %d\n", a);
+
+    return 0;
+}
+
+// 2. If/Else Statement
+
+// The Greatest Number Among the Given Three Number
+
+int GreatestNumberAmongTheGivenThreeNumber() {
+    int a356, b345, c356;
+
+    printf("Enter three integers: ");
+    scanf("%d %d %d", &a356, &b345, &c356);
+
+    if (a >= b && a >= c) {
+        printf("Greatest number = %d\n", a356);
+    } else if (b >= a && b >= c) {
+        printf("Greatest number = %d\n", b345);
+    } else {
+        printf("Greatest number = %d\n", c356);
+    }
+
+    return 0;
+}
+
+int PositiveNegative() {
+    int num;
+
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    if (num > 0) {
+        printf("%d is positive.\n", num);
+    } else if (num < 0) {
+        printf("%d is negative.\n", num);
+    } else {
+        printf("The number is zero.\n");
+    }
+
+    return 0;
+}
+
+
+int VowelConsonant(){
+    char ch1;
+
+    printf("Enter an alphabet character: ");
+    if (scanf(" %c", &ch1) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (!isalpha((unsigned char)ch1)) {
+        printf("'%c' is not an alphabet letter.\n", ch1);
+        return 0;
+    }
+
+    char lower = (char)tolower((unsigned char)ch1);
+    if (lower == 'a' || lower == 'e' || lower == 'i' ||
+        lower == 'o' || lower == 'u') {
+        printf("'%c' is a vowel.\n", ch1);
+    } else {
+        printf("'%c' is a consonant.\n", ch1);
+    }
+
+    return 0;
+}
+
+
+int AlphabetNot() {
+    char ch2;
+
+    printf("Enter a character: ");
+    if (scanf(" %c", &ch2) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (isalpha((unsigned char)ch2)) {
+        printf("'%c' is an alphabet character.\n", ch2);
+    } else {
+        printf("'%c' is not an alphabet character.\n", ch2);
+    }
+
+    return 0;
+}
+
+int UppercaseLowercaseSpecialCharacter() {
+    char ch;
+
+    printf("Enter a character: ");
+    if (scanf(" %c", &ch) != 1) {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    unsigned char uch = (unsigned char)ch;
+
+    if (isupper(uch)) {
+        printf("'%c' is an uppercase letter.\n", ch);
+    } else if (islower(uch)) {
+        printf("'%c' is a lowercase letter.\n", ch);
+    } else if (isdigit(uch)) {
+        printf("'%c' is a digit.\n", ch);
+    } else {
+        printf("'%c' is a special character.\n", ch);
+    }
+
+    return 0;
+}
+
+int PositiveNegative()
+{
+    double num;
+
+    printf("Enter a number: ");
+    if (scanf("%lf", &num) != 1)
+    {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (num > 0)
+    {
+        printf("The number is positive.\n");
+    }
+    else if (num < 0)
+    {
+        printf("The number is negative.\n");
+    }
+    else
+    {
+        printf("The number is zero.\n");
+    }
+
+    return 0;
+}
+
+
+int EvenOdd()
+{
+    long long num;
+
+    printf("Enter an integer: ");
+    if (scanf("%lld", &num) != 1)
+    {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (num % 2 == 0)
+    {
+        printf("%lld is even.\n", num);
+    }
+    else
+    {
+        printf("%lld is odd.\n", num);
+    }
+
+    return 0;
+}
+
+int GreatestOfTwoNumbers()
+{
+    double a, b;
+
+    printf("Enter two numbers: ");
+    if (scanf("%lf %lf", &a, &b) != 2)
+    {
+        printf("Invalid input.\n");
+        return 1;
+    }
+
+    if (a > b)
+    {
+        printf("%.6g is greatest.\n", a);
+    }
+    else if (b > a)
+    {
+        printf("%.6g is greatest.\n", b);
+    }
+    else
+    {
+        printf("Both numbers are equal (%.6g).\n", a);
+    }
+
+    return 0;
+}
 int main()
 {
-    nToThePower();
-    // nToThePowerUsingPOWFunction ();
+
+
+
+
+
+
     return 0;
 }
