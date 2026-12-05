@@ -5,9 +5,6 @@
 #include <string.h>
 #include <ctype.h>
 
-
-
-
 #define PI 3.14159265f
 /*
 // 250+ C Programs for Practice
@@ -370,9 +367,8 @@ int factorialOfGivenNumber() // what is the logic behind this?
     return 0;
 }
 
-
-
-int Persons_Name_in_Abbreviated() {
+int Persons_Name_in_Abbreviated()
+{
     char name[100];
     int i, last_space = -1;
 
@@ -385,8 +381,10 @@ int Persons_Name_in_Abbreviated() {
     int len = strlen(name);
 
     // Find the index of the last space (separating the surname)
-    for (i = 0; i < len; i++) {
-        if (name[i] == ' ') {
+    for (i = 0; i < len; i++)
+    {
+        if (name[i] == ' ')
+        {
             last_space = i;
         }
     }
@@ -394,42 +392,47 @@ int Persons_Name_in_Abbreviated() {
     printf("Abbreviated name: ");
 
     // If there are no spaces, print the single name as is
-    if (last_space == -1) {
+    if (last_space == -1)
+    {
         printf("%s\n", name);
         return 0;
     }
 
     // Print the first initial
-    if (name[0] != ' ') {
+    if (name[0] != ' ')
+    {
         printf("%c. ", toupper(name[0]));
     }
 
     // Print initials for any middle names before the last space
-    for (i = 1; i < last_space; i++) {
-        if (name[i] == ' ' && name[i + 1] != ' ') {
+    for (i = 1; i < last_space; i++)
+    {
+        if (name[i] == ' ' && name[i + 1] != ' ')
+        {
             printf("%c. ", toupper(name[i + 1]));
         }
     }
 
     // Print the full surname after the last space
-    for (i = last_space + 1; i < len; i++) {
+    for (i = last_space + 1; i < len; i++)
+    {
         printf("%c", name[i]);
     }
     printf("\n");
 
     return 0;
 }
-    for (i = last_space + 1; i < len; i++) {
-        printf("%c", name[i]);
-    }
-    printf("\n");
+for (i = last_space + 1; i < len; i++)
+{
+    printf("%c", name[i]);
+}
+printf("\n");
 
-    return 0;
+return 0;
 }
 
-
-
-int GrossSalary() {
+int GrossSalary()
+{
     float basic, hra, da, gross;
 
     printf("Enter basic salary: ");
@@ -448,7 +451,8 @@ int GrossSalary() {
     return 0;
 }
 
-int Percentage5Subjects() {
+int Percentage5Subjects()
+{
     float s1, s2, s3, s4, s5, total, percentage;
 
     printf("Enter marks for 5 subjects (out of 100 each): ");
@@ -463,7 +467,8 @@ int Percentage5Subjects() {
     return 0;
 }
 
-int CelsiusToFahrenheit() {
+int CelsiusToFahrenheit()
+{
     float celsius, fahrenheit;
 
     printf("Enter temperature in Celsius: ");
@@ -476,9 +481,8 @@ int CelsiusToFahrenheit() {
     return 0;
 }
 
-
-
-int SizeOfDataType() {
+int SizeOfDataType()
+{
     printf("Size of char:         %zu bytes\n", sizeof(char));
     printf("Size of short:        %zu bytes\n", sizeof(short));
     printf("Size of int:          %zu bytes\n", sizeof(int));
@@ -491,19 +495,22 @@ int SizeOfDataType() {
     return 0;
 }
 
-int FactorialOfANumber() {
+int FactorialOfANumber()
+{
     int n;
     unsigned long long fact = 1;
 
     printf("Enter a non-negative integer: ");
     scanf("%d", &n);
 
-    if (n < 0) {
+    if (n < 0)
+    {
         printf("Factorial is not defined for negative numbers.\n");
         return 1;
     }
 
-    for (int i = 1; i <= n; i++) {
+    for (int i = 1; i <= n; i++)
+    {
         fact *= i;
     }
 
@@ -512,8 +519,8 @@ int FactorialOfANumber() {
     return 0;
 }
 
-
-int ReadAndPrintTheFirstThreePowers() {
+int ReadAndPrintTheFirstThreePowers()
+{
     int n;
 
     printf("Enter an integer: ");
@@ -526,16 +533,15 @@ int ReadAndPrintTheFirstThreePowers() {
     return 0;
 }
 
-
-
-
-int AreaOfCircle() {
+int AreaOfCircle()
+{
     float radius, area;
 
     printf("Enter radius of the circle: ");
     scanf("%f", &radius);
 
-    if (radius < 0) {
+    if (radius < 0)
+    {
         printf("Radius cannot be negative.\n");
         return 1;
     }
@@ -547,10 +553,10 @@ int AreaOfCircle() {
     return 0;
 }
 
-
----------------------------
-int gcd(int a, int b) {
-    while (b != 0) {
+-- -- -- -- -- -- -- -- -- -- -- -- -- -int gcd(int a, int b)
+{
+    while (b != 0)
+    {
         int temp = b;
         b = a % b;
         a = temp;
@@ -558,13 +564,15 @@ int gcd(int a, int b) {
     return a;
 }
 
-int LCMTwoNumbers() {
+int LCMTwoNumbers()
+{
     int a, b;
 
     printf("Enter two positive integers: ");
     scanf("%d %d", &a, &b);
 
-    if (a <= 0 || b <= 0) {
+    if (a <= 0 || b <= 0)
+    {
         printf("Please enter positive integers greater than 0.\n");
         return 1;
     }
@@ -576,24 +584,27 @@ int LCMTwoNumbers() {
     return 0;
 }
 
-
-
-int GCDofTwoNumbers() {
+int GCDofTwoNumbers()
+{
     int a, b;
 
     printf("Enter two integers: ");
     scanf("%d %d", &a, &b);
 
     // Make values non-negative so GCD works for negative inputs too
-    if (a < 0) a = -a;
-    if (b < 0) b = -b;
+    if (a < 0)
+        a = -a;
+    if (b < 0)
+        b = -b;
 
-    if (a == 0 && b == 0) {
+    if (a == 0 && b == 0)
+    {
         printf("GCD is undefined when both numbers are 0.\n");
         return 1;
     }
 
-    while (b != 0) {
+    while (b != 0)
+    {
         int temp = b;
         b = a % b;
         a = temp;
@@ -608,103 +619,133 @@ int GCDofTwoNumbers() {
 
 // The Greatest Number Among the Given Three Number
 
-int GreatestNumberAmongTheGivenThreeNumber() {
+int GreatestNumberAmongTheGivenThreeNumber()
+{
     int a356, b345, c356;
 
     printf("Enter three integers: ");
     scanf("%d %d %d", &a356, &b345, &c356);
 
-    if (a >= b && a >= c) {
+    if (a >= b && a >= c)
+    {
         printf("Greatest number = %d\n", a356);
-    } else if (b >= a && b >= c) {
+    }
+    else if (b >= a && b >= c)
+    {
         printf("Greatest number = %d\n", b345);
-    } else {
+    }
+    else
+    {
         printf("Greatest number = %d\n", c356);
     }
 
     return 0;
 }
 
-int PositiveNegative() {
+int PositiveNegative()
+{
     int num;
 
     printf("Enter an integer: ");
     scanf("%d", &num);
 
-    if (num > 0) {
+    if (num > 0)
+    {
         printf("%d is positive.\n", num);
-    } else if (num < 0) {
+    }
+    else if (num < 0)
+    {
         printf("%d is negative.\n", num);
-    } else {
+    }
+    else
+    {
         printf("The number is zero.\n");
     }
 
     return 0;
 }
 
-
-int VowelConsonant(){
+int VowelConsonant()
+{
     char ch1;
 
     printf("Enter an alphabet character: ");
-    if (scanf(" %c", &ch1) != 1) {
+    if (scanf(" %c", &ch1) != 1)
+    {
         printf("Invalid input.\n");
         return 1;
     }
 
-    if (!isalpha((unsigned char)ch1)) {
+    if (!isalpha((unsigned char)ch1))
+    {
         printf("'%c' is not an alphabet letter.\n", ch1);
         return 0;
     }
 
     char lower = (char)tolower((unsigned char)ch1);
     if (lower == 'a' || lower == 'e' || lower == 'i' ||
-        lower == 'o' || lower == 'u') {
+        lower == 'o' || lower == 'u')
+    {
         printf("'%c' is a vowel.\n", ch1);
-    } else {
+    }
+    else
+    {
         printf("'%c' is a consonant.\n", ch1);
     }
 
     return 0;
 }
 
-
-int AlphabetNot() {
+int AlphabetNot()
+{
     char ch2;
 
     printf("Enter a character: ");
-    if (scanf(" %c", &ch2) != 1) {
+    if (scanf(" %c", &ch2) != 1)
+    {
         printf("Invalid input.\n");
         return 1;
     }
 
-    if (isalpha((unsigned char)ch2)) {
+    if (isalpha((unsigned char)ch2))
+    {
         printf("'%c' is an alphabet character.\n", ch2);
-    } else {
+    }
+    else
+    {
         printf("'%c' is not an alphabet character.\n", ch2);
     }
 
     return 0;
 }
 
-int UppercaseLowercaseSpecialCharacter() {
+int UppercaseLowercaseSpecialCharacter()
+{
     char ch;
 
     printf("Enter a character: ");
-    if (scanf(" %c", &ch) != 1) {
+    if (scanf(" %c", &ch) != 1)
+    {
         printf("Invalid input.\n");
         return 1;
     }
 
     unsigned char uch = (unsigned char)ch;
 
-    if (isupper(uch)) {
+    if (isupper(uch))
+    {
         printf("'%c' is an uppercase letter.\n", ch);
-    } else if (islower(uch)) {
+    }
+    else if (islower(uch))
+    {
         printf("'%c' is a lowercase letter.\n", ch);
-    } else if (isdigit(uch)) {
+    }
+    else if (isdigit(uch))
+    {
         printf("'%c' is a digit.\n", ch);
-    } else {
+    }
+    else
+    {
         printf("'%c' is a special character.\n", ch);
     }
 
@@ -737,7 +778,6 @@ int PositiveNegative()
 
     return 0;
 }
-
 
 int EvenOdd()
 {
@@ -788,13 +828,337 @@ int GreatestOfTwoNumbers()
 
     return 0;
 }
-int main()
+
+int GreatestOfThreeNumbers()
 {
+    int a, b, c;
 
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
 
-
-
-
+    if (a >= b && a >= c)
+    {
+        printf("%d is the greatest number.\n", a);
+    }
+    else if (b >= a && b >= c)
+    {
+        printf("%d is the greatest number.\n", b);
+    }
+    else
+    {
+        printf("%d is the greatest number.\n", c);
+    }
 
     return 0;
+}
+
+int LeapYear()
+{
+    int year;
+
+    printf("Enter a year: ");
+    scanf("%d", &year);
+
+    // Check if the year is a leap year
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+    {
+        printf("%d is a leap year.\n", year);
+    }
+    else
+    {
+        printf("%d is not a leap year.\n", year);
+    }
+
+    return 0;
+}
+
+int DateCorrectNot()
+{
+    int day, month, year;
+    int is_valid = 1;
+
+    printf("Enter date (DD MM YYYY): ");
+    scanf("%d %d %d", &day, &month, &year);
+
+    // Check if year is valid
+    if (year < 1)
+    {
+        is_valid = 0;
+    }
+
+    // Check if month is valid
+    if (month < 1 || month > 12)
+    {
+        is_valid = 0;
+    }
+    else
+    {
+        int max_days = 31;
+
+        // Months with 30 days
+        if (month == 4 || month == 6 || month == 9 || month == 11)
+        {
+            max_days = 30;
+        }
+        // February (using our previous leap year logic!)
+        else if (month == 2)
+        {
+            int is_leap = ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0));
+            max_days = is_leap ? 29 : 28;
+        }
+
+        // Check if day is valid for the given month
+        if (day < 1 || day > max_days)
+        {
+            is_valid = 0;
+        }
+    }
+
+    if (is_valid)
+    {
+        printf("The date is valid (correct).\n");
+    }
+    else
+    {
+        printf("The date is invalid (incorrect).\n");
+    }
+
+    return 0;
+}
+
+int VotingEligibilityChecker()
+{
+    int age;
+
+    printf("Enter your age: ");
+    scanf("%d", &age);
+
+    if (age < 0)
+    {
+        printf("Invalid age entered.\n");
+    }
+    else if (age >= 18)
+    {
+        printf("You are eligible to vote.\n");
+    }
+    else
+    {
+        printf("You are not eligible to vote. Wait %d more year(s).\n", 18 - age);
+    }
+
+    return 0;
+}
+
+int FindMaximumTwoNumbers()
+{
+    int a, b;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    if (a > b)
+    {
+        printf("%d is the maximum.\n", a);
+    }
+    else if (b > a)
+    {
+        printf("%d is the maximum.\n", b);
+    }
+    else
+    {
+        printf("Both numbers are equal.\n");
+    }
+
+    return 0;
+}
+
+int FindMaximumThreeNumbers()
+{
+    int a, b, c;
+
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
+
+    if (a >= b && a >= c)
+    {
+        printf("%d is the maximum.\n", a);
+    }
+    else if (b >= a && b >= c)
+    {
+        printf("%d is the maximum.\n", b);
+    }
+    else
+    {
+        printf("%d is the maximum.\n", c);
+    }
+
+    return 0;
+}
+
+int NegativePositiveZero()
+{
+    double num;
+
+    printf("Enter a number: ");
+    scanf("%lf", &num);
+
+    if (num > 0)
+    {
+        printf("%.2lf is positive.\n", num);
+    }
+    else if (num < 0)
+    {
+        printf("%.2lf is negative.\n", num);
+    }
+    else
+    {
+        printf("The number is zero.\n");
+    }
+
+    return 0;
+}
+
+int CheckNumbersDivisibleBy5and11ornot()
+{
+    int num;
+
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    // Since 5 and 11 are prime numbers, a number is divisible by both
+    // if and only if it is divisible by their product (55).
+    if (num % 55 == 0)
+    {
+        printf("%d is divisible by both 5 and 11.\n", num);
+    }
+    else
+    {
+        printf("%d is not divisible by both 5 and 11.\n", num);
+    }
+
+    return 0;
+}
+
+int EvenOdd.()
+{
+    int num;
+
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    if (num % 2 == 0)
+    {
+        printf("%d is even.\n", num);
+    }
+    else
+    {
+        printf("%d is odd.\n", num);
+    }
+
+    return 0;
+}
+
+int CheckLeapYear()
+{
+    int year;
+    printf("Enter a year: ");
+    scanf("%d", &year);
+    printf("%d is %s.\n", year, ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0)) ? "a leap year" : "not a leap year");
+    return 0;
+}
+
+int CheckAlphabetOrNot()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+    printf("%c is %s.\n", ch, ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? "an alphabet" : "not an alphabet");
+    return 0;
+}
+
+int vowelOrConsonant()
+
+{
+    char ch;
+
+    printf("Enter an alphabet: ");
+    scanf("%c", &ch);
+    printf("%c is %s.\n", ch,
+           (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ? "a vowel" : ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? "a consonant"
+                                                                                                                                                                                                                 : "not a valid alphabet");
+
+    return 0;
+}
+
+int AlphabetDigitOrspecialCharacter()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    // Condensed into a single-line nested ternary operator
+    printf("%c is %s.\n", ch,
+           ((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) ? "an alphabet" : (ch >= '0' && ch <= '9') ? "a digit"
+                                                                                                             : "a special character");
+
+    return 0;
+}
+
+int CheckUppercaseOrLowercaseAlphabet()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    // Condensed into a single-line nested ternary operator
+    printf("%c is %s.\n", ch,
+           (ch >= 'A' && ch <= 'Z') ? "an uppercase alphabet" : (ch >= 'a' && ch <= 'z') ? "a lowercase alphabet"
+                                                                                         : "not an alphabet");
+
+    return 0;
+}
+
+int InputToPrintWeekday()
+{
+    int week;
+    printf("Enter week number (1-7): ");
+    scanf("%d", &week);
+    printf("%s\n", (week >= 1 && week <= 7) ? (const char *[]){"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"}[week - 1] : "Invalid week number!");
+
+    return 0;
+}
+
+int InputMonthNumberAndPrintDays()
+{
+    int month;
+
+    printf("Enter month number (1-12): ");
+    scanf("%d", &month);
+    printf("%s\n", (month == 2) ? "28 or 29 days" : (month == 4 || month == 6 || month == 9 || month == 11) ? "30 days": (month >= 1 && month <= 12) ? "31 days" : "Invalid month number!");
+
+    return 0;
+}
+
+int CountTheTotalNumberOfNotesInAGivenAmount()
+{
+    int m;
+    printf("Enter month number (1-12): ");
+    if (scanf("%d", &m) != 1)
+    {
+        printf("Invalid input!\n");
+        return 1;
+    }
+
+    // Condensed into a single printf statement using a nested ternary operator
+    printf("%s\n", (m == 2) ? "28 or 29 days" : (m == 4 || m == 6 || m == 9 || m == 11) ? "30 days"
+                                            : (m >= 1 && m <= 12)                       ? "31 days"
+                                                                                        : "Invalid month number!");
+    return 0;
+}
+
+int main()
+{
+    return CountTheTotalNumberOfNotesInAGivenAmount();
 }
