@@ -30,24 +30,24 @@ Download
 • The Number Is Positive or Negative                                [Done]
 • The Number Is Even or Odd                                         [Done]
 • Greatest of Two Numbers                                           [Done]
-• Greatest Among Three Numbers
-• Leap Year
-• The Date Is Correct or Not
-• Voting Eligibility Checker
-• Find the maximum between two numbers.
-• Find the maximum between the three numbers.
-• Check whether a number is negative, positive or zero.
-• Check whether a number is divisible by 5 and 11 or not.
-• Find whether a number is even or odd.
-• Check whether a year is a leap year or not.
-• Check whether a character is an alphabet or not.
-• Input any alphabet and check whether it is vowel or consonant.
-• Input any character and check whether it is the alphabet, digit or special character.
-• Check whether a character is an uppercase or lowercase alphabet.
-• Input week number and print weekday.
-• Input month number and print number of days in that month.
-• Count the total number of notes in a given amount.
-• Input angles of a triangle and check whether the triangle is valid or not.
+• Greatest Among Three Numbers                                      [Done]
+• Leap Year                                                         [Done]
+• The Date Is Correct or Not                                        [Done]
+• Voting Eligibility Checker                                        [Done]
+• Find the maximum between two numbers.                             [Done]
+• Find the maximum between the three numbers.                       [Done]
+• Check whether a number is negative, positive or zero.             [Done]
+• Check whether a number is divisible by 5 and 11 or not.           [Done]
+• Find whether a number is even or odd.                             [Done]
+• Check whether a year is a leap year or not.                       [Done]
+• Check whether a character is an alphabet or not.                  [Done]
+• Input any alphabet and check whether it is vowel or consonant.    [Done]
+• Input any character and check whether it is the alphabet, digit or special character. [Done]
+• Check whether a character is an uppercase or lowercase alphabet.  [Done]
+• Input week number and print weekday.                              [Done]
+• Input month number and print number of days in that month.        [Done]
+• Count the total number of notes in a given amount.                [Done]
+• Input angles of a triangle and check whether the triangle is valid or not.[Done]
 • Input all sides of a triangle and check whether the triangle is valid or not.
 • Check whether the triangle is an equilateral, isosceles or scalene triangle.
 • Find all roots of a quadratic equation.
